@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/lab05_main.dir/src/main.cpp.o CMakeFiles/lab05_main.dir/src/mem_res.cpp.o -o lab05_main 

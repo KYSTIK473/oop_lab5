@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/lab05_tests.dir/tests/tests.cpp.o CMakeFiles/lab05_tests.dir/src/mem_res.cpp.o -o lab05_tests  lib/libgtest.a lib/libgtest_main.a lib/libgtest.a 
